@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn:*)",
+      "Bash(./mvnw.cmd clean test:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
